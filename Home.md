@@ -1,8 +1,8 @@
-Welcome to the baryon_biomes wiki!
+Welcome to the Baryon: Biomes wiki!
 
 This biome mod aims to add several new biomes and wood types!
 
-Curent Biomes:
+Current Biomes:
 
 Pine Forest: A forest of the first new tree, the Pine Tree!
 
